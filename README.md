@@ -5,6 +5,7 @@ Adds an abort-aware deadline to a queue handler.
 ```ts
 import { withQueueJobTimeout } from "@lucid-softworks/queue-timeout";
 
+const processImage = async (imageUrl: string) => ({ imageUrl, resized: true });
 const handler = withQueueJobTimeout(processImage, 30_000);
 ```
 
